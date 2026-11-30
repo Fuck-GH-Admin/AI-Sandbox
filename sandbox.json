@@ -1,5 +1,5 @@
 {
-  "name": "sandbox-smoke",
+  "name": "initial-pr-smoke",
   "platforms": [
     "ubuntu-24.04",
     "windows-2025",
