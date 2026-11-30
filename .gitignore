@@ -1,0 +1,10 @@
+out/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+target/

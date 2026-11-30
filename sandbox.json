@@ -1,0 +1,24 @@
+{
+  "name": "sandbox-smoke",
+  "platforms": [
+    "ubuntu-24.04",
+    "windows-2025",
+    "macos-15"
+  ],
+  "timeout_seconds": 120,
+  "commands": [
+    [
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "python",
+      "experiments/smoke.py"
+    ]
+  ]
+}
