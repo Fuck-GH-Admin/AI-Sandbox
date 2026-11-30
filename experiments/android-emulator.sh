@@ -6,8 +6,8 @@ export PATH="$sdk/platform-tools:$sdk/emulator:$sdk/cmdline-tools/latest/bin:$PA
 image="system-images;android-30;google_apis;x86_64"
 test -c /dev/kvm
 sudo chmod a+rw /dev/kvm
-emulator -accel-check | tee out/android/acceleration.txt
-sdkmanager --install "$image" >out/android/sdk-install.log 2>&1
+sdkmanager --install "emulator" "platform-tools" "$image" >out/android/sdk-install.log 2>&1
+"$sdk/emulator/emulator" -accel-check | tee out/android/acceleration.txt
 echo no | avdmanager create avd --force --name sandbox-api30 --package "$image" --device pixel_2
 emulator -avd sandbox-api30 -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -memory 2048 -cores 2 >out/android/emulator.log 2>&1 &
 emu=$!
