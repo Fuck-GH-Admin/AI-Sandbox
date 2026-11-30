@@ -1,24 +1,13 @@
 {
-  "name": "sandbox-smoke",
+  "name": "android-emulator",
   "platforms": [
-    "ubuntu-24.04",
-    "windows-2025",
-    "macos-15"
+    "ubuntu-24.04"
   ],
-  "timeout_seconds": 120,
+  "timeout_seconds": 1200,
   "commands": [
     [
-      "python",
-      "-m",
-      "unittest",
-      "discover",
-      "-s",
-      "tests",
-      "-v"
-    ],
-    [
-      "python",
-      "experiments/smoke.py"
+      "bash",
+      "experiments/android-emulator.sh"
     ]
   ]
 }
