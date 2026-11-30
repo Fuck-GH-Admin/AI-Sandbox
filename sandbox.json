@@ -1,24 +1,13 @@
 {
-  "name": "sandbox-smoke",
+  "name": "android-toolchain",
   "platforms": [
-    "ubuntu-24.04",
-    "windows-2025",
-    "macos-15"
+    "ubuntu-24.04"
   ],
-  "timeout_seconds": 120,
+  "timeout_seconds": 600,
   "commands": [
     [
-      "python",
-      "-m",
-      "unittest",
-      "discover",
-      "-s",
-      "tests",
-      "-v"
-    ],
-    [
-      "python",
-      "experiments/smoke.py"
+      "bash",
+      "experiments/android-toolchain.sh"
     ]
   ]
 }
